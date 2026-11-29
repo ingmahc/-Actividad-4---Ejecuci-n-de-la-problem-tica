@@ -1,0 +1,19 @@
+﻿id,fuente,texto,etiqueta_referencia
+C001,Red social A,"La campaña es excelente, me encanta el anuncio",positivo
+C002,Reseñas,El producto llegó rápido y funciona muy bien,positivo
+C003,Red social B,La atención fue amable y la experiencia fue buena,positivo
+C004,Reseñas,La calidad es excelente y volvería a comprar,positivo
+C005,Red social A,El anuncio es creativo y muy interesante,positivo
+C006,Red social B,"Me gusta la marca, ofrece un buen servicio",positivo
+C007,Reseñas,El producto llegó tarde y está dañado,negativo
+C008,Red social A,La campaña es aburrida y el mensaje confunde,negativo
+C009,Red social B,"Pésima atención, no solucionaron mi problema",negativo
+C010,Reseñas,La calidad es mala y el precio es demasiado alto,negativo
+C011,Red social A,"No me gustó el anuncio, esperaba algo mejor",negativo
+C012,Red social B,El servicio fue lento y la experiencia decepcionante,negativo
+C013,Reseñas,El producto cumple con lo esperado,neutro
+C014,Red social A,"Vi la campaña ayer, presenta información del producto",neutro
+C015,Red social B,El anuncio menciona nuevas características,neutro
+C016,Reseñas,El empaque es sencillo y contiene las instrucciones,neutro
+C017,Red social A,La marca publicó una actualización del servicio,neutro
+C018,Red social B,Compré el producto durante la promoción,neutro
